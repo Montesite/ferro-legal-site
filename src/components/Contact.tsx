@@ -72,24 +72,6 @@ const Contact = () => {
             })}
           </div>
 
-          <div className="bg-background p-4 sm:p-6 lg:p-8 rounded-lg shadow-md">
-            <h3 className="text-xl sm:text-2xl font-bold text-primary mb-4 sm:mb-6 text-center">
-              Localização
-            </h3>
-            <div className="aspect-video w-full rounded-lg overflow-hidden shadow-lg">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3843.8!2d-54.6!3d-16.47!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTbCsDI4JzEyLjAiUyA1NMKwMzYnMDAuMCJX!5e0!3m2!1spt-BR!2sbr!4v1234567890"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Localização da Ferro Velho Auto Peças Leonardo"
-              ></iframe>
-            </div>
-          </div>
-
           <div className="mt-8 sm:mt-12 text-center">
             <Button 
               size="lg"
