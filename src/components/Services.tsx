@@ -26,17 +26,17 @@ const Services = () => {
   ];
 
   return (
-    <section id="servicos" className="py-20 bg-background">
-      <div className="container mx-auto px-4">
+    <section id="servicos" className="py-12 sm:py-16 lg:py-20 bg-background">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-6 text-foreground">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-center mb-4 sm:mb-6 text-foreground">
             Nossos serviços
           </h2>
-          <p className="text-xl text-center text-muted-foreground mb-16 max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg lg:text-xl text-center text-muted-foreground mb-8 sm:mb-12 lg:mb-16 max-w-3xl mx-auto px-4">
             Soluções completas para o setor automotivo com qualidade, confiança e compromisso ambiental
           </p>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
             {services.map((service, index) => {
               const Icon = service.icon;
               return (
@@ -45,15 +45,15 @@ const Services = () => {
                   className="border-2 hover:border-accent transition-all duration-300 hover:shadow-xl group"
                 >
                   <CardHeader>
-                    <div className="w-16 h-16 bg-gradient-to-br from-accent/20 to-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                      <Icon className="w-8 h-8 text-accent" />
+                    <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-br from-accent/20 to-primary/10 rounded-lg flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-110 transition-transform">
+                      <Icon className="w-6 h-6 sm:w-8 sm:h-8 text-accent" />
                     </div>
-                    <CardTitle className="text-2xl font-bold text-primary group-hover:text-accent transition-colors">
+                    <CardTitle className="text-xl sm:text-2xl font-bold text-primary group-hover:text-accent transition-colors">
                       {service.title}
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <CardDescription className="text-lg text-muted-foreground leading-relaxed">
+                    <CardDescription className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                       {service.description}
                     </CardDescription>
                   </CardContent>
