@@ -30,7 +30,7 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="Logo Ferro Velho Leonardo" className="h-22 w-auto" />
+            <img src={logo} alt="Logo Ferro Velho Leonardo" className="h-20 w-auto" />
             <div className="hidden md:block">
               <div className="text-sm font-bold">Ferro Velho</div>
               <div className="text-lg font-bold text-accent">Leonardo</div>
